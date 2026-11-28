@@ -24170,6 +24170,27 @@
       "subtype": "running",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 6,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 6,
+      "subtype": "running",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 9,
+      "subtype": "walking",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -49228,6 +49249,16 @@
           "distance": 21524.44921875,
           "elevation_gain": 19.0,
           "moving_time": 8019.1099853515625
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "25226249133",
+            "25226706496"
+          ],
+          "count": 2,
+          "distance": 11857.30029296875,
+          "elevation_gain": 10.0,
+          "moving_time": 3722.930999994278
         }
       },
       "Swim": {
@@ -51205,6 +51236,15 @@
           "distance": 632.47998046875,
           "elevation_gain": 1.0,
           "moving_time": 526.8989868164062
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "25228132889"
+          ],
+          "count": 1,
+          "distance": 700.7100219726562,
+          "elevation_gain": 0.0,
+          "moving_time": 632.0
         }
       },
       "jump_rope": {
@@ -51239,7 +51279,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:01:22.267671+00:00",
+  "generated_at": "2026-11-28T21:55:22.817662+00:00",
   "other_bucket": "OtherSports",
   "repo": "khoang03-beep/git-sweaty",
   "source": "garmin",
