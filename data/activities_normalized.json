@@ -44952,5 +44952,18 @@
     "start_date_local": "2026-11-30T11:16:16",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 10749.849609375,
+    "elevation_gain": 0.0,
+    "id": "25260703266",
+    "moving_time": 3090.7799999713898,
+    "name": "W5 Tue - 5 x 8:00 threshold",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-01T11:06:32",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
