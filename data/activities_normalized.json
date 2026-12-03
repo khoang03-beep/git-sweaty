@@ -44965,5 +44965,31 @@
     "start_date_local": "2026-12-01T11:06:32",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 12215.48046875,
+    "elevation_gain": 0.0,
+    "id": "25269190175",
+    "moving_time": 4261.40087890625,
+    "name": "W5 Wed - Easy 65 min + strides",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-02T06:35:08",
+    "type": "VirtualRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 11344.2197265625,
+    "elevation_gain": 0.0,
+    "id": "25280180402",
+    "moving_time": 3235.0,
+    "name": "W5 Thu - 10 x 4:00 threshold",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-03T06:59:51",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
