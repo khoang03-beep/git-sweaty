@@ -45043,5 +45043,18 @@
     "start_date_local": "2026-12-05T07:06:48",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 18603.1796875,
+    "elevation_gain": 17.0,
+    "id": "25311379631",
+    "moving_time": 6901.009999990463,
+    "name": "Buena Park - W5 Sun - Long easy 115 min",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-06T04:51:57",
+    "type": "Run",
+    "year": 2026
   }
 ]
