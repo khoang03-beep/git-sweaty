@@ -45056,5 +45056,31 @@
     "start_date_local": "2026-12-06T04:51:57",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 8989.33984375,
+    "elevation_gain": 0.0,
+    "id": "25321133939",
+    "moving_time": 3297.0,
+    "name": "W6 Mon - Easy 55 min",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-07T06:38:56",
+    "type": "VirtualRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 5752.240234375,
+    "elevation_gain": 0.0,
+    "id": "25323976252",
+    "moving_time": 2172.0,
+    "name": "Treadmill Running",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-07T11:17:51",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
