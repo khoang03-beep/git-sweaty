@@ -45082,5 +45082,18 @@
     "start_date_local": "2026-12-07T11:17:51",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 6381.490234375,
+    "elevation_gain": 2.0,
+    "id": "25332586416",
+    "moving_time": 2544.0,
+    "name": "Irvine Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-08T06:54:24",
+    "type": "Run",
+    "year": 2026
   }
 ]
