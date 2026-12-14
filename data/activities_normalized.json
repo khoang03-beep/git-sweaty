@@ -45173,5 +45173,18 @@
     "start_date_local": "2026-12-12T04:48:49",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 13138.419921875,
+    "elevation_gain": 13.0,
+    "id": "25384027572",
+    "moving_time": 5322.0,
+    "name": "Buena Park Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-13T05:26:22",
+    "type": "Run",
+    "year": 2026
   }
 ]
