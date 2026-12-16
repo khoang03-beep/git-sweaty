@@ -45225,5 +45225,31 @@
     "start_date_local": "2026-12-15T04:13:21",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 2914.639892578125,
+    "elevation_gain": 1.0,
+    "id": "25416908998",
+    "moving_time": 1084.0,
+    "name": "Fountain Valley Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-16T10:04:57",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 8625.0400390625,
+    "elevation_gain": 6.0,
+    "id": "25417384406",
+    "moving_time": 2491.7939453125,
+    "name": "Fountain Valley - 5 x 6:00",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-16T10:24:00",
+    "type": "Run",
+    "year": 2026
   }
 ]
