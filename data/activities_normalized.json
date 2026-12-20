@@ -45316,5 +45316,31 @@
     "start_date_local": "2026-12-19T04:32:38",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 4997.5498046875,
+    "elevation_gain": 2.0,
+    "id": "25454119150",
+    "moving_time": 1968.0,
+    "name": "Buena Park - Long Run",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-20T05:59:18",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 4997.6298828125,
+    "elevation_gain": 2.0,
+    "id": "25454379572",
+    "moving_time": 1260.0,
+    "name": "5k time trial",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-20T06:35:37",
+    "type": "Run",
+    "year": 2026
   }
 ]
