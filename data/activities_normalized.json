@@ -45342,5 +45342,31 @@
     "start_date_local": "2026-12-20T06:35:37",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 2071.93994140625,
+    "elevation_gain": 0.0,
+    "id": "25463322272",
+    "moving_time": 776.333984375,
+    "name": "Treadmill Running",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-21T06:37:33",
+    "type": "VirtualRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 8145.22998046875,
+    "elevation_gain": 0.0,
+    "id": "25463713749",
+    "moving_time": 2400.9449999928474,
+    "name": "3 x 10:00",
+    "raw_activity_type": "treadmill_running",
+    "raw_type": "treadmill_running",
+    "start_date_local": "2026-12-21T06:53:34",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
