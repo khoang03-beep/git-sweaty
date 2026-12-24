@@ -45407,5 +45407,31 @@
     "start_date_local": "2026-12-22T11:23:47",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 10104.2998046875,
+    "elevation_gain": 2.0,
+    "id": "25489244833",
+    "moving_time": 2940.860000014305,
+    "name": "Buena Park - 6 x 6:00",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-23T17:42:37",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 1313.75,
+    "elevation_gain": 2.0,
+    "id": "25496193591",
+    "moving_time": 1037.0,
+    "name": "Buena Park Walking",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-24T09:31:43",
+    "type": "Walk",
+    "year": 2026
   }
 ]
