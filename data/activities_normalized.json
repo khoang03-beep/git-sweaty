@@ -45433,5 +45433,57 @@
     "start_date_local": "2026-12-24T09:31:43",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 4508.91015625,
+    "elevation_gain": 4.0,
+    "id": "25502492114",
+    "moving_time": 1784.0,
+    "name": "Buena Park Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-25T06:17:28",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 9177.650390625,
+    "elevation_gain": 8.0,
+    "id": "25502877715",
+    "moving_time": 2640.60888671875,
+    "name": "Buena Park - 10 x 3:00",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-25T06:51:35",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 648.6599731445312,
+    "elevation_gain": 1.0,
+    "id": "25502909622",
+    "moving_time": 227.0,
+    "name": "Buena Park Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-12-25T07:35:54",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 736.4400024414062,
+    "elevation_gain": 1.0,
+    "id": "25503887238",
+    "moving_time": 678.0,
+    "name": "Buena Park Walking",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-25T09:52:35",
+    "type": "Walk",
+    "year": 2026
   }
 ]
